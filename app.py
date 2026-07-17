@@ -1,7 +1,7 @@
 # gen ai tutor
 from google import genai
 import gradio as gr
-client=genai.Client(api_key=" ")
+client=genai.Client(api_key=os.getenv("API-KEY)
 SYSTEM_PROMPT="""
   You are a studymate AI and very intelligent tutor and educational assistant
   Instructions:
